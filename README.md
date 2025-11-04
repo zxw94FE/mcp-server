@@ -2,6 +2,10 @@
 
 一个模型上下文协议 (MCP) 服务器，为 AI 交互提供智能能提示词优化功能。此服务器在提供实用的提示词增强功的同时，展示了 MCP 的核心概念。
 
+<a href="https://glama.ai/mcp/servers/@zxw94FE/mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@zxw94FE/mcp-server/badge" alt="Prompt Optimizer Server MCP server" />
+</a>
+
 ## 🎯 展示的核心 MCP 概念
 
 此服务器展示了模型上下文协议的基本概念：
